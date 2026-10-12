@@ -82,22 +82,7 @@ const finalLetter = {
 };
 ```
 
-### 5. Add Photos
-
-1. Drop your images into **`public/assets/images/`**
-2. Edit **`src/data/memories.js`**:
-
-```js
-const memories = [
-  {
-    image: "/assets/images/photo1.jpg",
-    caption: "That day... ❤️"
-  },
-  // Add more photos
-];
-```
-
-### 6. Add a Video
+### 5. Add a Video
 
 1. Drop your video into **`public/assets/videos/`**
 2. Edit **`src/data/siteConfig.js`**:
@@ -147,7 +132,6 @@ src/
 │   ├── loveLetter.js
 │   ├── finalLetter.js
 │   ├── playlist.js
-│   ├── memories.js
 │   └── yesResponses.js
 │
 ├── components/     ← 🧩 React components (don't need to edit)

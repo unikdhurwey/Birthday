@@ -1,4 +1,5 @@
 import { useState, useCallback, useRef, useEffect } from "react";
+import { createPortal } from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import HeartBurst from "./HeartBurst";
 import "../styles/questionCard.css";
@@ -8,7 +9,7 @@ const escapeMessages = [
   "Wait... what? 😭",
   "Are you sure? 👀",
   "I don't think that's the answer... 🥺",
-  "Amrugaa pleaseeee...",
+  "Sarthvi pleaseeee...",
   "You KNOW the answer.",
   "That button has trust issues now 😂",
   "It's scared of you!",
@@ -35,6 +36,7 @@ export default function QuestionCard({ question, onYes }) {
   const [miniBounce, setMiniBounce] = useState(false);
   const escapeMessageTimer = useRef(null);
   const yesButtonRef = useRef(null);
+  const noButtonRef = useRef(null);
 
   // Cleanup timers on unmount
   useEffect(() => {
@@ -69,17 +71,41 @@ export default function QuestionCard({ question, onYes }) {
     setAttemptCount(newAttempt);
 
     const padding = 24;
-    const buttonWidth = 160;
-    const buttonHeight = 56;
-    const maxX = window.innerWidth - buttonWidth - padding;
-    const maxY = window.innerHeight - buttonHeight - padding;
+    const buttonWidth = noButtonRef.current?.offsetWidth || 160;
+    const buttonHeight = noButtonRef.current?.offsetHeight || 56;
+    const maxScale = 1.2;
+    const maxRotation = (25 * Math.PI) / 180;
+    const transformedHalfWidth =
+      (buttonWidth * maxScale * Math.cos(maxRotation) +
+        buttonHeight * maxScale * Math.sin(maxRotation)) /
+      2;
+    const transformedHalfHeight =
+      (buttonWidth * maxScale * Math.sin(maxRotation) +
+        buttonHeight * maxScale * Math.cos(maxRotation)) /
+      2;
+    const horizontalInset = Math.max(
+      padding,
+      transformedHalfWidth - buttonWidth / 2 + padding
+    );
+    const verticalInset = Math.max(
+      padding,
+      transformedHalfHeight - buttonHeight / 2 + padding
+    );
+    const viewportWidth = document.documentElement.clientWidth;
+    const viewportHeight = window.innerHeight;
+    const maxX = Math.max(horizontalInset, viewportWidth - buttonWidth - horizontalInset);
+    const maxY = Math.max(verticalInset, viewportHeight - buttonHeight - verticalInset);
 
     // Try up to 20 times to find a spot that doesn't overlap YES
     let newX, newY;
     let tries = 0;
     do {
-      newX = padding + Math.random() * Math.max(0, maxX - padding);
-      newY = padding + Math.random() * Math.max(0, maxY - padding);
+      newX =
+        horizontalInset +
+        Math.random() * Math.max(0, maxX - horizontalInset);
+      newY =
+        verticalInset +
+        Math.random() * Math.max(0, maxY - verticalInset);
       tries++;
     } while (overlapsYes(newX, newY, buttonWidth, buttonHeight) && tries < 20);
 
@@ -168,6 +194,7 @@ export default function QuestionCard({ question, onYes }) {
         {/* Initial NO button — before first escape */}
         {!noPosition && (
           <motion.button
+            ref={noButtonRef}
             className="question-btn-no"
             onMouseEnter={handleNoInteraction}
             onTouchStart={handleNoInteraction}
@@ -180,30 +207,34 @@ export default function QuestionCard({ question, onYes }) {
       </div>
 
       {/* Escaped NO button — smooth animated fixed position */}
-      <AnimatePresence>
-        {noPosition && (
-          <motion.button
-            className={`question-btn-no is-escaping ${miniBounce ? "is-bouncing" : ""}`}
-            animate={{
-              left: noPosition.x,
-              top: noPosition.y,
-              rotate: noStyle.rotation,
-              scale: noStyle.scale,
-            }}
-            transition={noSpring}
-            onMouseEnter={handleNoInteraction}
-            onTouchStart={handleNoInteraction}
-            onClick={handleNoInteraction}
-            style={{ position: "fixed" }}
-          >
-            {noText}
-            {/* Mini heart that pops on escape */}
-            <span className="no-btn-mini-heart" key={attemptCount} aria-hidden="true">
-              💔
-            </span>
-          </motion.button>
-        )}
-      </AnimatePresence>
+      {createPortal(
+        <AnimatePresence>
+          {noPosition && (
+            <motion.button
+              ref={noButtonRef}
+              className={`question-btn-no is-escaping ${miniBounce ? "is-bouncing" : ""}`}
+              animate={{
+                left: noPosition.x,
+                top: noPosition.y,
+                rotate: noStyle.rotation,
+                scale: noStyle.scale,
+              }}
+              transition={noSpring}
+              onMouseEnter={handleNoInteraction}
+              onTouchStart={handleNoInteraction}
+              onClick={handleNoInteraction}
+              style={{ position: "fixed" }}
+            >
+              {noText}
+              {/* Mini heart that pops on escape */}
+              <span className="no-btn-mini-heart" key={attemptCount} aria-hidden="true">
+                💔
+              </span>
+            </motion.button>
+          )}
+        </AnimatePresence>,
+        document.body
+      )}
 
       {/* Playful escape message */}
       <AnimatePresence>

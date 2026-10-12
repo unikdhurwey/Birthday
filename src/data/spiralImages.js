@@ -3,88 +3,56 @@
 
 const spiralImages = [
   {
-    src: "/assets/spiral/8CC4F821-AE8E-4DE4-AF70-8FFF1D20DCBB.JPG",
-    alt: "8CC4F821 AE8E 4DE4 AF70 8FFF1D20DCBB",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.22.47 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.22.47 PM",
   },
   {
-    src: "/assets/spiral/IMG_4916.PNG",
-    alt: "IMG 4916",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.23.54 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.23.54 PM",
   },
   {
-    src: "/assets/spiral/IMG_5357.JPG",
-    alt: "IMG 5357",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.24.31 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.24.31 PM",
   },
   {
-    src: "/assets/spiral/IMG_5880.PNG",
-    alt: "IMG 5880",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.25.04 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.25.04 PM",
   },
   {
-    src: "/assets/spiral/IMG_6892.PNG",
-    alt: "IMG 6892",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.25.48 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.25.48 PM",
   },
   {
-    src: "/assets/spiral/IMG_7165.PNG",
-    alt: "IMG 7165",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.17 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.26.17 PM",
   },
   {
-    src: "/assets/spiral/IMG_7187.JPG",
-    alt: "IMG 7187",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.29 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.26.29 PM",
   },
   {
-    src: "/assets/spiral/IMG_7188.JPG",
-    alt: "IMG 7188",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.48 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.26.48 PM",
   },
   {
-    src: "/assets/spiral/IMG_7229.PNG",
-    alt: "IMG 7229",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.07 PM (1).jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.29.07 PM (1)",
   },
   {
-    src: "/assets/spiral/IMG_7350.JPG",
-    alt: "IMG 7350",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.07 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.29.07 PM",
   },
   {
-    src: "/assets/spiral/IMG_7351.JPG",
-    alt: "IMG 7351",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.08 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.29.08 PM",
   },
   {
-    src: "/assets/spiral/IMG_7352.JPG",
-    alt: "IMG 7352",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.30.17 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.30.17 PM",
   },
   {
-    src: "/assets/spiral/IMG_7531.JPG",
-    alt: "IMG 7531",
-  },
-  {
-    src: "/assets/spiral/IMG_7686.PNG",
-    alt: "IMG 7686",
-  },
-  {
-    src: "/assets/spiral/IMG_7691.PNG",
-    alt: "IMG 7691",
-  },
-  {
-    src: "/assets/spiral/IMG_7707.JPG",
-    alt: "IMG 7707",
-  },
-  {
-    src: "/assets/spiral/IMG_7709.JPG",
-    alt: "IMG 7709",
-  },
-  {
-    src: "/assets/spiral/IMG_7940.jpg",
-    alt: "IMG 7940",
-  },
-  {
-    src: "/assets/spiral/IMG_7944.jpg",
-    alt: "IMG 7944",
-  },
-  {
-    src: "/assets/spiral/photo1.jpg",
-    alt: "photo1",
-  },
-  {
-    src: "/assets/spiral/photo3.jpg",
-    alt: "photo3",
+    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.30.50 PM.jpeg",
+    alt: "Whats App Image 2026 10 09 at 11.30.50 PM",
   }
 ];
 

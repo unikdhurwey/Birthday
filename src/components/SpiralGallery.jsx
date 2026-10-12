@@ -5,7 +5,7 @@ import useInView from "../hooks/useInView";
 import InfiniteSpiral from "./InfiniteSpiral";
 import spiralImages from "../data/spiralImages";
 import "../styles/spiralGallery.css";
-import "../styles/memoryGallery.css"; // Reuse lightbox styles
+import "../styles/lightbox.css";
 
 export default function SpiralGallery() {
   const [headerRef, headerInView] = useInView({ threshold: 0.3 });

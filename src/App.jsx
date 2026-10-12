@@ -13,7 +13,6 @@ import QuestionJourney from "./components/QuestionJourney";
 import TransitionScreen from "./components/TransitionScreen";
 import FinalLetter from "./components/FinalLetter";
 import VideoSection from "./components/VideoSection";
-import MemoryGallery from "./components/MemoryGallery";
 import SpiralGallery from "./components/SpiralGallery";
 import FinalScreen from "./components/FinalScreen";
 import StageNav from "./components/StageNav";
@@ -28,7 +27,7 @@ import useAudioPlayer from "./hooks/useAudioPlayer";
   2 = Love Letter (scrollable)
   3 = Question Journey
   4 = Transition Screen
-  5 = Final Letter + Video + Gallery + Final Screen (scrollable)
+  5 = Final Letter + Video + Spiral Gallery + Final Screen (scrollable)
 */
 
 const pageVariants = {
@@ -181,7 +180,6 @@ export default function App() {
             <FinalLetter />
             <VideoSection />
             <SpiralGallery />
-            <MemoryGallery />
             <FinalScreen />
           </motion.div>
         )}

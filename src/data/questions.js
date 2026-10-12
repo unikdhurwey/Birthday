@@ -103,7 +103,7 @@ const questions = [
       "That's what someone who thinks about me would say.",
       "The evidence suggests otherwise 👀",
       "Google says you're lying.",
-      "Amrugaa 😭",
+      "Sarthvi 😭",
       "You're thinking about me RIGHT NOW.",
       "Caught in 4K 📸",
     ],
@@ -127,7 +127,7 @@ const questions = [
     ],
   },
   {
-    question: "Do you still love me even just a little? :)",
+    question: "Do you love me even just a little? :)",
     yesText: "More than a little (this would actually make me cry😭)",
     noTexts: [
       "😭😭😭",
@@ -141,7 +141,7 @@ const questions = [
       "The whole internet disagrees.",
       "Your eyes say something different 👀",
       "I'm going to pretend I didn't see that.",
-      "Amrugaa... seriously? 😭",
+      "Sarthvi... seriously? 😭",
       "My heart just cracked a little.",
       "I know you love me. I KNOW IT.",
     ],
@@ -164,8 +164,8 @@ const questions = [
     isTransition: true,
   },
   {
-    question: "Would you ever someday like to be mine forever? :(",
-    yesText: "(If 'Yes' then whisper 'anything random' close in my ear while we hug or don't if it's a 'No'😭❤️)",
+    question: "Would you  be mine forever? :(",
+    yesText: "(If 'Yes' then whisper 'LOVE YOU BANDAR' close in my ear while we hug or don't if it's a 'No'😭❤️)",
     noTexts: [
       "Not an option 😭",
       "You're stuck with me",

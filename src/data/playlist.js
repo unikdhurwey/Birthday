@@ -3,94 +3,44 @@
 
 const playlist = [
   {
-    title: "Colors",
-    artist: "Jake Llaguno",
-    src: "/assets/music/Colors (Official Lyric Video) Jake Llaguno.mp3",
-  },
-  {
-    title: "Guzarish",
-    artist: "Javed Ali, Sonu Nigam",
+    title: "Full Video Guzarish Ghajini Aamir Khan, Asin A.R. Rahman Javed Ali, Sonu Nigam",
+    artist: "Unknown Artist",
     src: "/assets/music/Full Video Guzarish Ghajini Aamir Khan, Asin A.R. Rahman Javed Ali, Sonu Nigam.mp3",
   },
   {
-    title: "Haan Tu Hain",
-    artist: "KK",
+    title: "Haan Tu Hain Full Video Jannat Emraan Hashmi, Sonal Chauhan KK Pritam Sayeed Quadri",
+    artist: "Unknown Artist",
     src: "/assets/music/Haan Tu Hain - Full Video Jannat Emraan Hashmi, Sonal Chauhan KK Pritam Sayeed Quadri.mp3",
   },
   {
-    title: "Khuda Jaane",
-    artist: "KK, Shilpa Rao",
+    title: "Khuda Jaane Full Song Bachna Ae Haseeno Ranbir Kapoor, Deepika Vishal Shekhar, KK, Shilpa",
+    artist: "Unknown Artist",
     src: "/assets/music/Khuda Jaane Full Song Bachna Ae Haseeno Ranbir Kapoor, Deepika Vishal Shekhar, KK, Shilpa.mp3",
   },
   {
-    title: "Deslocado",
-    artist: "NAPA",
-    src: "/assets/music/NAPA - Deslocado (Official Video).mp3",
-  },
-  {
-    title: "Prem Ki Naiya",
-    artist: "Neeraj Shridhar",
+    title: "Prem Ki Naiya Hai Ram Ke Bharose Full Video Song HD | Ranbir Kapoor, Katrina Kaif",
+    artist: "Gaane Filmi",
     src: "/assets/music/Prem Ki Naiya Hai Ram Ke Bharose Full Video Song HD Ranbir Kapoor, Katrina Kaif.mp3",
   },
   {
-    title: "ily (i love you baby)",
-    artist: "Surf Mesa ft. Emilee",
+    title: "Surf Mesa ily (i love you baby) (feat. Emilee) (Official Audio)",
+    artist: "Unknown Artist",
     src: "/assets/music/Surf Mesa - ily (i love you baby) (feat. Emilee) (Official Audio).mp3",
   },
   {
-    title: "Tu Jaane Na",
-    artist: "Atif Aslam",
+    title: "Tu Jaane Na Lyrical Ajab Prem Ki Ghazab Kahani Atif Aslam Ranbir Kapoor, Katrina",
+    artist: "Unknown Artist",
     src: "/assets/music/Tu Jaane Na - Lyrical Ajab Prem Ki Ghazab Kahani Atif Aslam Ranbir Kapoor, Katrina.mp3",
   },
   {
-    title: "Aperture",
-    artist: "Harry Styles",
-    src: "/assets/music/aperture.mp3",
-  },
-  {
-    title: "Back to Friends",
-    artist: "sombr",
-    src: "/assets/music/back-to-friends.mp3",
-  },
-  {
-    title: "Can't Help Falling In Love",
-    artist: "Elvis Presley",
-    src: "/assets/music/cant-help-falling-in-love.mp3",
-  },
-  {
-    title: "Chidiya",
-    artist: "Vilen",
-    src: "/assets/music/chidiya.mp3",
-  },
-  {
-    title: "Duniyaa",
-    artist: "Akhil & Dhvani Bhanushali",
-    src: "/assets/music/duniyaa.mp3",
-  },
-  {
-    title: "High On You",
-    artist: "State of Sound",
+    title: "high on you",
+    artist: "Unknown Artist",
     src: "/assets/music/high-on-you.mp3",
   },
   {
-    title: "Home",
-    artist: "Edith Whiskers",
-    src: "/assets/music/home.mp3",
-  },
-  {
-    title: "One of Your Girls",
-    artist: "Troye Sivan",
-    src: "/assets/music/one-of-your-girls.mp3",
-  },
-  {
-    title: "Pyar Ki Si",
-    artist: "Nanku, Lambo Drive",
+    title: "Nanku, Lambo Drive - Pyar Ki Si [Lyrics]",
+    artist: "Nanku",
     src: "/assets/music/pyar-ki-si.mp3",
-  },
-  {
-    title: "Reckless",
-    artist: "Madison Beer",
-    src: "/assets/music/reckless.mp3",
   }
 ];
 
