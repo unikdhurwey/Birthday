@@ -1,6 +1,6 @@
-# 💗 For Amrugaa — An Interactive Love Letter
+# 💗 — An Interactive Love Letter
 
-A beautiful, interactive romantic website that takes Amrugaa on a journey through your feelings.
+A beautiful, interactive romantic website that takes Amruga on a journey through your feelings.
 
 ## 🚀 Quick Start
 
@@ -23,9 +23,9 @@ Edit **`src/data/siteConfig.js`**
 
 ```js
 const siteConfig = {
-  herName: "Amrugaa",      // ← Change her name
-  myName: "Rudra",          // ← Change your name
-  welcomeGreeting: "Hey Amrugaa... ❤️",
+  herName: " ",      // ← Change her name
+  myName: " ",          // ← Change your name
+  welcomeGreeting: "Hey ... ❤️",
   // ... all text is here
 };
 ```
@@ -69,7 +69,7 @@ Edit **`src/data/finalLetter.js`**
 
 ```js
 const finalLetter = {
-  greeting: "For Amrugaa,",
+  greeting: "For her name,",
   intro: "Opening paragraph...",
   paragraphs: [
     "Paragraph 1...",
@@ -78,7 +78,7 @@ const finalLetter = {
   ],
   ending: "Closing message ❤️",
   signature: "With all my heart,",
-  signatureName: "Rudra(Bhondu Pest :3)❤️",
+  signatureName: "your name",
 };
 ```
 
@@ -177,5 +177,5 @@ npm run build
 
 ---
 
-## 💝 Made with love for Amrugaa
+## 💝 Made with love for Amruga
 # BirthdaySurprise
