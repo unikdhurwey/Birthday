@@ -1,6 +1,6 @@
 # 💗 — An Interactive Love Letter
 
-A beautiful, interactive romantic website that takes Amruga on a journey through your feelings.
+A beautiful, interactive romantic website that takes name on a journey through your feelings.
 
 ## 🚀 Quick Start
 
@@ -177,5 +177,5 @@ npm run build
 
 ---
 
-## 💝 Made with love for Amruga
+## 💝 Made with love for name
 # BirthdaySurprise
