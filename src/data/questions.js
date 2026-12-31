@@ -165,7 +165,7 @@ const questions = [
   },
   {
     question: "Would you  be mine forever? :(",
-    yesText: "(If 'Yes' then whisper 'LOVE YOU BANDAR' close in my ear while we hug or don't if it's a 'No'😭❤️)",
+    yesText: "(If 'Yes' then whisper 'LOVE YOU PUCCHU' close in my ear while we hug or don't if it's a 'No'😭❤️)",
     noTexts: [
       "Not an option 😭",
       "You're stuck with me",

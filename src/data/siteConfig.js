@@ -6,11 +6,11 @@
 
 const siteConfig = {
   // ── Names ──────────────────────────────────
-  herName: "Sarthvi",
-  myName: "Prakhar",
+  herName: "Vaibhavi",
+  myName: "Unik",
 
   // ── Welcome Screen ─────────────────────────
-  welcomeGreeting: "Happy Birthday, Sarthvi, My Everythinggg :3! 🎂❤️",
+  welcomeGreeting: "Happy Birthday, Vaibhavi, My Everythinggg :3! 🎂❤️",
   welcomeSubtext: "I tried to make something special for your special day.",
   welcomeButton: "Come here, Imma tell you something :0 💗",
 
@@ -35,8 +35,8 @@ const siteConfig = {
   finalLine1: "If there is one thing I hope you remember from all of this...",
   finalLine2: "You mean more to me than I could ever fit into a website.",
   finalLine3: "Thank you for being born. Thank you for being you. ❤️",
-  finalline4: "I'll be ur pyara bandar forever ❤️",
-  finalClosing: "Happy 20th Birthday, Sarthvi 'Bauni Badmashh 😈' :3. ❤️🎂",
+  finalline4: "I'll be ur pyara pucchhu forever ❤️",
+  finalClosing: "Happy 20th Birthday, Vaibhavi  :3. ❤️🎂",
 
   // ── Easter Egg ─────────────────────────────
   easterEggMessage: "kissiiii... Godi :3? I Love you so fucking muchh>.< ❤️",

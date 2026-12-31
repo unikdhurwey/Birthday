@@ -3,56 +3,84 @@
 
 const spiralImages = [
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.22.47 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.22.47 PM",
+    src: "/assets/spiral/2026_08_20_01_18_27_IMG_4406.JPG",
+    alt: "2026 08 20 01 18 27 IMG 4406",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.23.54 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.23.54 PM",
+    src: "/assets/spiral/2026_09_26_19_44_29_IMG_5928.JPG",
+    alt: "2026 09 26 19 44 29 IMG 5928",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.24.31 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.24.31 PM",
+    src: "/assets/spiral/2026_09_26_19_49_27_IMG_5945.JPG",
+    alt: "2026 09 26 19 49 27 IMG 5945",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.25.04 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.25.04 PM",
+    src: "/assets/spiral/2026_10_02_11_57_38_IMG_6152.JPG",
+    alt: "2026 10 02 11 57 38 IMG 6152",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.25.48 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.25.48 PM",
+    src: "/assets/spiral/IMG_0254.PNG",
+    alt: "IMG 0254",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.17 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.26.17 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.29.54 (10).jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.29.54 (10)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.29 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.26.29 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.29.54 (2).jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.29.54 (2)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.26.48 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.26.48 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.29.55 (10).jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.29.55 (10)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.07 PM (1).jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.29.07 PM (1)",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.29.55 (2).jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.29.55 (2)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.07 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.29.07 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.53.22.jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.53.22",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.29.08 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.29.08 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 11.53.50 (1).jpeg",
+    alt: "Whats App Image 2026 12 31 at 11.53.50 (1)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.30.17 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.30.17 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.10.14 (1).jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.10.14 (1)",
   },
   {
-    src: "/assets/spiral/WhatsApp Image 2026-10-09 at 11.30.50 PM.jpeg",
-    alt: "Whats App Image 2026 10 09 at 11.30.50 PM",
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.10.14 (7).jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.10.14 (7)",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.12.25.jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.12.25",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.14.41.jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.14.41",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.14.42 (1).jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.14.42 (1)",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.36.34 (1).jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.36.34 (1)",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.36.38.jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.36.38",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.36.41.jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.36.41",
+  },
+  {
+    src: "/assets/spiral/WhatsApp Image 2026-12-31 at 12.36.45.jpeg",
+    alt: "Whats App Image 2026 12 31 at 12.36.45",
   }
 ];
 
